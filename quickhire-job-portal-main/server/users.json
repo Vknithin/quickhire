@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "email": "nithin14abcd@gmail.com",
+    "password": "$2a$10$N9xdQ.srFWJI7jBDBS3Fve5Roi2ZPdiUBSAhCAI2fAuLzII5pgg7e",
+    "role": "worker",
+    "display_name": "nithin",
+    "avatar_url": null,
+    "created_at": "2026-02-22T22:14:04.000Z",
+    "referral_code": "QH-RQA3EN"
+  },
+  {
+    "id": 2,
+    "email": "plum@gmail.com",
+    "password": "$2a$10$6Vrx0qTWCiMUd8x2NuYtvOYM4Ef8m2s9PD01W/VpS1SktiSr9QfMG",
+    "role": "employer",
+    "display_name": "plum",
+    "avatar_url": null,
+    "created_at": "2026-02-28T18:32:02.000Z",
+    "referral_code": "QH-UHVCTP"
+  },
+  {
+    "id": 3,
+    "email": "employer@techcorp.com",
+    "password": "$2a$10$v4Tvc75HP67YOZqZ/WdkLeK0CCPDIUuTF.6MTIhFrHAqXfxkqbAQa",
+    "role": "employer",
+    "display_name": "TechCorp Solutions",
+    "avatar_url": null,
+    "created_at": "2026-02-28T18:34:43.000Z",
+    "referral_code": "QH-GC4LMV"
+  },
+  {
+    "id": 4,
+    "email": "john.smith@example.com",
+    "password": "$2a$10$Qjh6Dy5kt.6qOFcz478gFOw/sJxPISBioTH7k/8qHSy3jkfAPVFTO",
+    "role": "worker",
+    "display_name": "John Smith",
+    "avatar_url": null,
+    "created_at": "2026-02-28T19:03:49.000Z",
+    "referral_code": "QH-XAPA3Q"
+  },
+  {
+    "id": 5,
+    "email": "nithin@gmail.com",
+    "password": "$2a$10$4HXC0e5kNqv/8GMrJ8iwxOzciEbGvGuM0eLgcOBMTmUc6i0w0mOPm",
+    "role": "worker",
+    "display_name": "nithin",
+    "avatar_url": null,
+    "created_at": "2026-02-28T19:31:09.000Z",
+    "referral_code": "QH-7GRJ4N"
+  },
+  {
+    "id": 6,
+    "email": "testworker@example.com",
+    "password": "$2a$10$TxRHyPLwcSRZYkLzF3RGL.stqIFDY545CbmjUADC/PGA5xq0DA/oW",
+    "role": "worker",
+    "display_name": "Test Worker",
+    "avatar_url": null,
+    "created_at": "2026-03-09T20:04:29.000Z",
+    "referral_code": "QH-QPXF2E"
+  },
+  {
+    "id": 7,
+    "email": "company@quickhire.com",
+    "password": "$2a$10$vzPt/4NS11xR.6MlpHXd4edCy88sIKkoP/doViudLQOgHp0WYICIO",
+    "role": "employer",
+    "display_name": "QuickHire Demo Company",
+    "avatar_url": null,
+    "created_at": "2026-03-11T20:40:50.000Z",
+    "referral_code": "QH-7KVRXH"
+  },
+  {
+    "id": 8,
+    "email": "company1@example.com",
+    "password": "$2a$10$3Nn0OoV3ernZfGhA4TJPre.0KkBkfGT6n.V7wDrW6qEeOJw4J5U8m",
+    "role": "employer",
+    "display_name": "Test Company 1",
+    "avatar_url": null,
+    "created_at": "2026-03-17T06:23:44.000Z",
+    "referral_code": "QH-VW2NHQ"
+  },
+  {
+    "id": 9,
+    "email": "company2@example.com",
+    "password": "$2a$10$Z5lq5kLZvLgm15tGhf0e0uqFMySqz0twD0zlwIiiyzjbYwvGCaeaq",
+    "role": "employer",
+    "display_name": "Test Company 2",
+    "avatar_url": null,
+    "created_at": "2026-03-17T06:23:44.000Z",
+    "referral_code": "QH-GRWFYZ"
+  }
+]

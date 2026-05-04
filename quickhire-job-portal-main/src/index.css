@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Playful, vibrant color palette */
+    --background: 280 60% 98%;
+    --foreground: 270 70% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 270 70% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 270 70% 15%;
+
+    /* Vibrant Purple Primary (#7c3aed) */
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Pink-Silver Secondary (#b8a0dc) */
+    --secondary: 264 43% 75%;
+    --secondary-foreground: 270 70% 15%;
+
+    /* Silver Accent (#c8c8d8) */
+    --accent: 240 13% 82%;
+    --accent-foreground: 270 70% 15%;
+
+    /* Gold Tertiary (#fbbf24) */
+    --tertiary: 43 96% 56%;
+    --tertiary-foreground: 270 70% 15%;
+
+    /* Violet Quaternary (#9966ff) */
+    --quaternary: 260 100% 70%;
+    --quaternary-foreground: 0 0% 100%;
+
+    --muted: 280 40% 95%;
+    --muted-foreground: 270 30% 50%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 280 30% 90%;
+    --input: 280 30% 92%;
+    --ring: 270 85% 65%;
+
+    --radius: 1rem;
+
+    /* Glow effects for playful theme */
+    --primary-glow: 270 85% 75%;
+    --secondary-glow: 180 100% 65%;
+    --accent-glow: 330 100% 85%;
+    --tertiary-glow: 45 100% 75%;
+    
+    /* Enhanced shadows */
+    --shadow-elegant: 0 10px 40px -10px hsl(var(--primary) / 0.3);
+    --shadow-playful: 0 8px 30px -5px hsl(var(--accent) / 0.4);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  .dark {
+    --background: 270 50% 8%;
+    --foreground: 280 60% 95%;
+
+    --card: 270 45% 12%;
+    --card-foreground: 280 60% 95%;
+
+    --popover: 270 45% 12%;
+    --popover-foreground: 280 60% 95%;
+
+    --primary: 262 83% 65%;
+    --primary-foreground: 270 50% 8%;
+
+    --secondary: 264 43% 80%;
+    --secondary-foreground: 270 50% 8%;
+
+    --accent: 240 13% 88%;
+    --accent-foreground: 270 50% 8%;
+
+    --tertiary: 43 96% 65%;
+    --tertiary-foreground: 270 50% 8%;
+
+    --quaternary: 260 100% 75%;
+    --quaternary-foreground: 270 50% 8%;
+
+    --muted: 270 40% 15%;
+    --muted-foreground: 280 30% 60%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 280 60% 95%;
+
+    --border: 270 40% 20%;
+    --input: 270 40% 18%;
+    --ring: 270 85% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Geist', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-grid-pattern {
+    background-image: radial-gradient(circle at 2px 2px, hsl(var(--muted-foreground) / 0.1) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+  .glass {
+    @apply backdrop-blur-md bg-white/70 dark:bg-black/70 border border-white/20 dark:border-white/10;
+  }
+  
+  /* Gradient mesh backgrounds */
+  .bg-mesh-gradient {
+    background: 
+      radial-gradient(at 10% 20%, hsl(var(--primary) / 0.2) 0px, transparent 50%),
+      radial-gradient(at 80% 80%, hsl(var(--secondary) / 0.25) 0px, transparent 50%),
+      radial-gradient(at 50% 50%, hsl(var(--accent) / 0.15) 0px, transparent 50%);
+    background-size: 100% 100%;
+  }
+  
+  .bg-mesh-gradient-vibrant {
+    background: 
+      radial-gradient(at 0% 0%, hsl(var(--primary) / 0.3) 0px, transparent 40%),
+      radial-gradient(at 100% 0%, hsl(var(--secondary) / 0.3) 0px, transparent 40%),
+      radial-gradient(at 100% 100%, hsl(var(--accent) / 0.3) 0px, transparent 40%),
+      radial-gradient(at 0% 100%, hsl(var(--tertiary) / 0.25) 0px, transparent 40%),
+      radial-gradient(at 50% 50%, hsl(var(--quaternary) / 0.15) 0px, transparent 50%);
+  }
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "email": "nithin14abcd@gmail.com",
+    "role": "worker"
+  },
+  {
+    "email": "plum@gmail.com",
+    "role": "employer"
+  },
+  {
+    "email": "employer@techcorp.com",
+    "role": "employer"
+  },
+  {
+    "email": "john.smith@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "nithin@gmail.com",
+    "role": "worker"
+  },
+  {
+    "email": "testworker@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "company@quickhire.com",
+    "role": "employer"
+  },
+  {
+    "email": "company1@example.com",
+    "role": "employer"
+  },
+  {
+    "email": "company2@example.com",
+    "role": "employer"
+  },
+  {
+    "email": "company3@example.com",
+    "role": "employer"
+  },
+  {
+    "email": "company4@example.com",
+    "role": "employer"
+  },
+  {
+    "email": "company5@example.com",
+    "role": "employer"
+  },
+  {
+    "email": "customer1@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer2@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer3@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer4@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer5@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer6@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer7@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer8@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer9@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "customer10@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "freelancer1@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "freelancer2@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "freelancer3@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "freelancer4@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "freelancer5@example.com",
+    "role": "worker"
+  },
+  {
+    "email": "vandana@gmail.coh",
+    "role": "worker"
+  }
+]
