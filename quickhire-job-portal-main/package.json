@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "typescript": "~5.9.3",
-    "vite": "^7.2.4"
+    "vite": "^8.0.16"
   },
   "dependencies": {
     "@blinkdotnew/sdk": "2.3.5",
@@ -52,7 +52,7 @@
     "@react-three/fiber": "^9.5.0",
     "@react-three/postprocessing": "^3.0.4",
     "@types/three": "^0.183.1",
-    "@vitejs/plugin-react": "^5.1.2",
+    "@vitejs/plugin-react": "^5.2.0",
     "autoprefixer": "10.4.16",
     "axios": "^1.13.5",
     "class-variance-authority": "^0.7.1",
